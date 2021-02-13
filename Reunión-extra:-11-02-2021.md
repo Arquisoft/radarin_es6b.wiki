@@ -6,5 +6,6 @@
 5. Raúl Alonso García
 6. Adrián Álvarez Rodríguez
 
-# Acciones
+# Objetivos cumplidos
+
 Hemos modificado el readme de acuerdo a lo que se nos exigió en las practicas de laboratorio.
