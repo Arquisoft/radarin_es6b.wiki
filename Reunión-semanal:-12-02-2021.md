@@ -14,6 +14,7 @@ Los subgrupos son:
 > Con apartados 6, 7 y 9:
 > > Mónica
 > > Pablo
+< <
 > Con apartados 1, 3, 5 y 10:
 > > Raúl
 > > Adrián
