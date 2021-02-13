@@ -12,14 +12,14 @@ Hemos dividido el trabajo para realizar la documentación del proyecto en distin
 
 Los subgrupos son:
 Con apartados 6, 7 y 9:
-> Mónica
-> Pablo
+* Mónica
+* Pablo
 
 Con apartados 1, 3, 5 y 10:
->  Raúl
->  Adrián
+*  Raúl
+*  Adrián
 
 Con apartados 2, 4, 8 y 11:
->  Candela
->  Fernando
+*  Candela
+*  Fernando
 
