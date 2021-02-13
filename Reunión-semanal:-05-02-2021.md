@@ -10,3 +10,7 @@
 # Decisiones
 
 Decidimos usar el editor Visual Code para la modificación del código.
+
+# Objetivos
+
+Realizar las modificaciones pertinentes en el readme del repositorio.
