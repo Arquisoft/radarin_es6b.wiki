@@ -13,7 +13,7 @@ Todos los objetivos de la semana pasada han sido cumplidos. Se han realizado tod
 # Decisiones
 
 - Utilizar el apartado de Issues más frecuentemente y con más interacción entre usuarios
-- 
+- Decidimos utilizar una base de datos relacional
 
 # Objetivos
 
